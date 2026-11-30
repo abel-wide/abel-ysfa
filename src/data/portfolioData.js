@@ -36,7 +36,7 @@ export const skills = {
     // ← ተጨማሪ ክህሎቶችህን እዚህ ጨምር
   ],
   databaseAndBackend: [
-    "Node.js",
+    "MariaDB",
     "MongoDB",
     "REST APIs",
     "postgreSQL",
