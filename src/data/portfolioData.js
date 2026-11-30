@@ -32,6 +32,8 @@ export const skills = {
     "Node.js",
     "Tailwind CSS",
     "Express.js",
+    "Next.js",
+    "Nestjs",
 
     // ← ተጨማሪ ክህሎቶችህን እዚህ ጨምር
   ],
@@ -78,6 +80,7 @@ export const experience = [
     description: "Developed a web-based platform for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
   },
+  
   // ተጨማሪ ልምድ ካለህ ከዚህ በታች ጨምር
 ];
 // ============================================================
@@ -91,6 +94,22 @@ export const projects = [
     description: "Architected a scalable e-commerce solution featuring secure payment integration and a responsive React/Tailwind admin dashboard.",
     tags: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
     link: "#",
+  },
+
+   {
+    title: "ISCMSS",
+    company: "Wachemo University Community Excellence School Management System",
+    period: "2026",
+    description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
+    tags: ["Next.js 16(React 19)", "TypeScript", "Tailwind CSS", "Nestjs", "postgreSQL"],
+  },
+
+    {
+    title: "ISCMSS",
+    company: "Wachemo University Community Excellence School Management System",
+    period: "2026",
+    description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
+    tags: ["Next.js 16(React 19)", "TypeScript", "Tailwind CSS", "Nestjs", "postgreSQL"],
   },
 
   // ተጨማሪ ፕሮጀክት ካለህ ከዚህ በታች ጨምር
