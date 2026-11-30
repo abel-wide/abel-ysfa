@@ -66,15 +66,15 @@ export const skills = {
 export const experience = [
   {
     role: "Bsc Graduation Project",
-    company: "Ethiopian University",
+    company: "Wachemo University Community Excellence School Management System",
     period: "2022 - 2024",
-    description: "Developed a web-based platform for managing courses with secure authentication, course enrollment, and user profile management.",
+    description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
   },
   {
-    role: "Frontend Developer Intern",
-    company: "Dan Energy",
-    period: "April 2024 - July 2024",
+    role: "Full Stack Developer Intern",
+    company: "Diga Technology Solutions",
+    period: "January 2025 - February 2026",
     description: "Developed a web-based platform for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
   },
@@ -92,14 +92,7 @@ export const projects = [
     tags: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
     link: "#",
   },
-  {
-    title: "Cheap Delala",
-    subtitle: "Full Stack Developer",
-    year: "2024",
-    description: "Developed a platform connecting house buyers and sellers with secure messaging functionality and an admin page.",
-    tags: ["React", "Node.js", "Express", "MongoDB"],
-    link: "#",
-  },
+
   // ተጨማሪ ፕሮጀክት ካለህ ከዚህ በታች ጨምር
 ];
 
@@ -110,7 +103,7 @@ export const education = [
   {
     school: "Wachemo University",           
     degree: "Bachelor of Computer Science",
-    period: "2022-2026",               
+    period: "2023-2026",               
     details: [
       "CGPA: in progress (4th year)",
       "Thesis: Integrated School Community Management System",
@@ -120,7 +113,7 @@ export const education = [
   {
     school: "Dinkula Secondary and Preparatory", 
     degree: "Secondary School Education",
-    period: "2018 - 2021",
+    period: "2019 - 2022",
     details: [
       "Strong academic foundation in sciences."
     ],
