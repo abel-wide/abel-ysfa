@@ -10,13 +10,12 @@ export const personalInfo = {
   about:
     "I am a 4th-year Computer Science student passionate about building responsive web and mobile applications. and. I juiner website developer in designing and building responsive web applications continuous learning. Skilled in a strong drive for problem-solving and innovative thinking. A collaborative team player with a keen eye for detail. Proven track record in full-stack development using MERN stack and mobile development.",
   email: "abelyesfa5@gmail.com",
-  phone: "+251-9XX-XXX-XXX",            // ← ስልክህን አስገባ
+  phone: "+251-920-809-9106",            // ← ስልክህን አስገባ
   location: "Ethiopia",                 // ← አድራሻህን አስገባ
   resumeUrl: "#",                       // ← CV ካለህ ሊንክ
   social: {
     github: "https://github.com/abel-wide", 
-    linkedin: "https://linkedin.com/in/abelyesfa",
-    telegram: "https://t.me/abelyesfa",
+    linkedin: "https://www.linkedin.com/in/abel-yesfa-0314bata/",
   },
 };
 
@@ -68,7 +67,7 @@ export const skills = {
 export const experience = [
   {
     role: "Bsc Graduation Project",
-    company: "Wachemo University Community Excellence School Management System",
+    company: "Wachemo University Community Excellency School Management System",
     period: "2022 - 2024",
     description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
@@ -98,7 +97,7 @@ export const projects = [
 
    {
     title: "ISCMSS",
-    company: "Wachemo University Community Excellence School Management System",
+    company: "Wachemo University Community Excellency School Management System",
     period: "2026",
     description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["Next.js 16(React 19)", "TypeScript", "Tailwind CSS", "Nestjs", "postgreSQL"],
@@ -106,7 +105,7 @@ export const projects = [
 
     {
     title: "ISCMSS",
-    company: "Wachemo University Community Excellence School Management System",
+    company: "Wachemo University Community Excellency School Management System",
     period: "2026",
     description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["Next.js 16(React 19)", "TypeScript", "Tailwind CSS", "Nestjs", "postgreSQL"],
