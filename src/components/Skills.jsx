@@ -1,5 +1,18 @@
 import { skills } from '../data/portfolioData'
 
+const DatabaseIcon = () => (
+  <svg 
+    xmlns="http://www.w3.org/2000/svg" 
+    viewBox="0 0 24 24" 
+    fill="#49A5E6" 
+    className="w-6 h-6"
+  >
+    <path d="M12 2C6.477 2 2 3.79 2 6s4.477 4 10 4 10-1.79 10-4-4.477-4-10-4z"/>
+    <path d="M2 10.5v3c0 2.21 4.477 4 10 4s10-1.79 10-4v-3c0 2.21-4.477 4-10 4s-10-1.79-10-4z"/>
+    <path d="M2 16.5v3c0 2.21 4.477 4 10 4s10-1.79 10-4v-3c0 2.21-4.477 4-10 4s-10-1.79-10-4z"/>
+  </svg>
+);
+
 const sections = [
   { 
     key: 'languagesAndFrameworks', 
@@ -11,9 +24,9 @@ const sections = [
   { 
     key: 'databaseAndBackend', 
     title: 'Database & Backend', 
-    icon: '🗄️', 
-    iconColor: 'text-green-600', 
-    iconBg: 'bg-green-50' 
+    icon: <DatabaseIcon />, // <-- Replaced the emoji here
+    iconColor: 'text-blue-600', // Changed to match the blue icon
+    iconBg: 'bg-blue-50' // Changed to match the blue icon
   },
   { 
     key: 'toolsAndDevOps', 

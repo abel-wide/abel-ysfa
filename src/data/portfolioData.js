@@ -41,6 +41,7 @@ export const skills = {
     "MongoDB",
     "REST APIs",
     "postgreSQL",
+    "mysql"
     // ← የኋላ ክህሎቶችህን እዚህ አስገባ (ለምሳሌ "Firebase", "Node.js")
   ],
   toolsAndDevOps: [
