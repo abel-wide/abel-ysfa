@@ -24,7 +24,7 @@ export default function Timeline() {
             <div className="space-y-12">
               {experience.map((exp, i) => (
                 <div key={i} className="relative flex flex-col md:flex-row gap-8 md:gap-16 items-start group">
-                  {/* የጊዜ መስመር (Line & Dot) */}
+                  {/* Timeline (Line & Dot) */}
                   <div className="hidden md:flex flex-col items-center mt-8">
                     <div className="w-12 h-12 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center z-10 group-hover:border-primary transition-colors shadow-sm">
                       <svg className="w-5 h-5 text-slate-400 group-hover:text-primary transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -34,24 +34,41 @@ export default function Timeline() {
                     <div className="w-px h-full bg-slate-200 absolute top-12 bottom-0 -z-10"></div>
                   </div>
 
-                  {/* የካርድ ይዘት */}
-                  <div className="flex-1 bg-white border border-slate-200 rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div className="flex flex-col md:flex-row justify-between items-start mb-4 gap-4">
-                      <div>
-                        <h4 className="text-2xl font-bold text-slate-900">{exp.role}</h4>
-                        <p className="text-primary font-semibold mt-1">{exp.company}</p>
+                  {/* Card Content */}
+                  <div className="flex-1 bg-white border border-slate-200 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden">
+                    
+                    {/* NEW: Image Header */}
+                    {exp.image && (
+                      <div className="w-full h-64 md:h-80 bg-slate-100 relative border-b border-slate-100">
+                        <img 
+                          src={exp.image} 
+                          alt={exp.role} 
+                          className="w-full h-full object-cover object-top"
+                        />
                       </div>
-                      <span className="bg-slate-100 text-slate-600 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap">
-                        🗓️ {exp.period}
-                      </span>
-                    </div>
-                    <p className="text-slate-600 leading-relaxed mb-6">{exp.description}</p>
-                    <div className="flex flex-wrap gap-2">
-                      {exp.tags?.map((t) => (
-                        <span key={t} className="bg-slate-50 border border-slate-200 text-slate-600 px-3 py-1 rounded-lg text-sm font-medium">
-                          {t}
+                    )}
+
+                    <div className="p-8">
+                      <div className="flex flex-col md:flex-row justify-between items-start mb-4 gap-4">
+                        <div>
+                          <h4 className="text-2xl font-bold text-slate-900">{exp.role}</h4>
+                          <p className="text-primary font-semibold mt-1">{exp.company}</p>
+                        </div>
+                        <span className="bg-blue-50 text-blue-600 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap flex items-center gap-2">
+                          <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                          </svg>
+                          {exp.period}
                         </span>
-                      ))}
+                      </div>
+                      <p className="text-slate-600 leading-relaxed mb-6">{exp.description}</p>
+                      <div className="flex flex-wrap gap-2">
+                        {exp.tags?.map((t) => (
+                          <span key={t} className="bg-slate-50 border border-slate-200 text-slate-600 px-3 py-1 rounded-lg text-sm font-medium">
+                            {t}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -73,7 +90,7 @@ export default function Timeline() {
             <div className="space-y-12">
               {projects.map((p, i) => (
                 <div key={i} className="relative flex flex-col md:flex-row gap-8 md:gap-16 items-start group">
-                  {/* የጊዜ መስመር (Line & Dot) */}
+                  {/* Timeline (Line & Dot) */}
                   <div className="hidden md:flex flex-col items-center mt-8">
                     <div className="w-12 h-12 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center z-10 group-hover:border-primary transition-colors shadow-sm">
                       <svg className="w-5 h-5 text-slate-400 group-hover:text-primary transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -83,33 +100,50 @@ export default function Timeline() {
                     <div className="w-px h-full bg-slate-200 absolute top-12 bottom-0 -z-10"></div>
                   </div>
 
-                  {/* የካርድ ይዘት */}
-                  <div className="flex-1 bg-white border border-slate-200 rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div className="flex flex-col md:flex-row justify-between items-start mb-4 gap-4">
-                      <div>
-                        <h4 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-                          {p.title}
-                        </h4>
-                        {p.subtitle && <p className="text-primary font-semibold mt-1">{p.subtitle}</p>}
+                  {/* Card Content */}
+                  <div className="flex-1 bg-white border border-slate-200 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden">
+                    
+                    {/* NEW: Image Header */}
+                    {p.image && (
+                      <div className="w-full h-64 md:h-80 bg-slate-100 relative border-b border-slate-100">
+                        <img 
+                          src={p.image} 
+                          alt={p.title} 
+                          className="w-full h-full object-cover object-top"
+                        />
                       </div>
-                      <span className="bg-slate-100 text-slate-600 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap">
-                        🗓️ {p.year}
-                      </span>
-                    </div>
-                    <p className="text-slate-600 leading-relaxed mb-6">{p.description}</p>
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {p.tags?.map((t) => (
-                        <span key={t} className="bg-slate-50 border border-slate-200 text-slate-600 px-3 py-1 rounded-lg text-sm font-medium flex items-center gap-1">
-                          <svg className="w-3 h-3 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-                    {p.link && (
-                      <a href={p.link} target="_blank" rel="noreferrer" className="inline-flex items-center text-sm font-bold text-primary hover:text-blue-700">
-                        View Project <span className="ml-1 group-hover:translate-x-1 transition-transform">→</span>
-                      </a>
                     )}
+
+                    <div className="p-8">
+                      <div className="flex flex-col md:flex-row justify-between items-start mb-4 gap-4">
+                        <div>
+                          <h4 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
+                            {p.title}
+                          </h4>
+                          {p.subtitle && <p className="text-primary font-semibold mt-1">{p.subtitle}</p>}
+                        </div>
+                        <span className="bg-blue-50 text-blue-600 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap flex items-center gap-2">
+                          <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                          </svg>
+                          {p.year || p.period}
+                        </span>
+                      </div>
+                      <p className="text-slate-600 leading-relaxed mb-6">{p.description}</p>
+                      <div className="flex flex-wrap gap-2 mb-6">
+                        {p.tags?.map((t) => (
+                          <span key={t} className="bg-slate-50 border border-slate-200 text-slate-600 px-3 py-1 rounded-lg text-sm font-medium flex items-center gap-1">
+                            <svg className="w-3 h-3 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                      {p.link && (
+                        <a href={p.link} target="_blank" rel="noreferrer" className="inline-flex items-center text-sm font-bold text-primary hover:text-blue-700">
+                          View Project <span className="ml-1 group-hover:translate-x-1 transition-transform">→</span>
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               ))}

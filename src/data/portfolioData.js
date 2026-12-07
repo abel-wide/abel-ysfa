@@ -2,7 +2,8 @@
 //  ⭐ ይህን ፋይል ብቻ ቀይር — የአንተን መረጃ እዚህ አስገባ
 //  ሁሉም ገጹ ላይ በራሱ ይታያል።
 // ============================================================
-
+import schoolProjectImg from '../assets/iscms1.png'; 
+import ecommerceImg from '../assets/iscmss.png';
 export const personalInfo = {
   name: "Abel Yesfa",
   title: "Full Stack & App Developer",
@@ -69,9 +70,10 @@ export const experience = [
   {
     role: "Bsc Graduation Project",
     company: "Wachemo University Community Excellency School Management System",
-    period: "2022 - 2024",
+    period: "2026",
     description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
+    image: schoolProjectImg,
   },
   {
     role: "Full Stack Developer Intern",
@@ -79,6 +81,7 @@ export const experience = [
     period: "January 2025 - February 2026",
     description: "Developed a web-based platform for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
+    image: ecommerceImg,
   },
   
   // ተጨማሪ ልምድ ካለህ ከዚህ በታች ጨምር
