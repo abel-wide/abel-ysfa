@@ -3,7 +3,7 @@
 //  ሁሉም ገጹ ላይ በራሱ ይታያል።
 // ============================================================
 import schoolProjectImg from '../assets/iscms1.png'; 
-import ecommerceImg from '../assets/iscmss.png';
+import ISCMSSImg from '../assets/iscmss.png';
 export const personalInfo = {
   name: "Abel Yesfa",
   title: "Full Stack & App Developer",
@@ -81,7 +81,7 @@ export const experience = [
     period: "January 2025 - February 2026",
     description: "Developed a web-based platform for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
-    image: ecommerceImg,
+    
   },
   
   // ተጨማሪ ልምድ ካለህ ከዚህ በታች ጨምር
@@ -96,7 +96,6 @@ export const projects = [
     year: "2024",
     description: "Architected a scalable e-commerce solution featuring secure payment integration and a responsive React/Tailwind admin dashboard.",
     tags: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
-    link: "#",
   },
 
    {
@@ -105,14 +104,7 @@ export const projects = [
     period: "2026",
     description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
     tags: ["Next.js 16(React 19)", "TypeScript", "Tailwind CSS", "Nestjs", "postgreSQL"],
-  },
-
-    {
-    title: "ISCMSS",
-    company: "Wachemo University Community Excellency School Management System",
-    period: "2026",
-    description: "Developed a web-based platform and Android App for managing courses with secure authentication, course enrollment, and user profile management.",
-    tags: ["Next.js 16(React 19)", "TypeScript", "Tailwind CSS", "Nestjs", "postgreSQL"],
+    image: ISCMSSImg,
   },
 
   // ተጨማሪ ፕሮጀክት ካለህ ከዚህ በታች ጨምር
@@ -137,7 +129,10 @@ export const education = [
     degree: "Secondary School Education",
     period: "2019 - 2022",
     details: [
-      "Strong academic foundation in sciences."
+      "Strong academic foundation in sciences.",
+      "Active participation with school management person and students.",
+      "Good academic performance and leadership skills.",
+
     ],
   }
 ];
