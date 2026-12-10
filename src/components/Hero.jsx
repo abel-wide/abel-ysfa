@@ -1,5 +1,6 @@
 import { FaGithub, FaLinkedin, FaTelegram } from 'react-icons/fa'
 import { personalInfo } from '../data/portfolioData'
+import abelPhoto from '../assets/abel\'s.png' // 1. Import your image here
 
 export default function Hero() {
   return (
@@ -14,7 +15,7 @@ export default function Hero() {
           {personalInfo.title}</h2>
           <p className="text-slate-500 leading-relaxed mb-8 max-w-lg">{personalInfo.about}</p>
           
-                    {/* Buttons matching the image */}
+          {/* Buttons matching the image */}
           <div className="flex flex-wrap gap-4 mb-8">
             
             {/* Hire Me Button - Blue */}
@@ -65,9 +66,18 @@ export default function Hero() {
         {/* Right Content (Avatar/Image) */}
         <div className="hidden md:flex justify-center">
           <div className="relative group">
-            <div className="absolute inset-0 bg-primary blur-3xl opacity-20 rounded-full group-hover:opacity-40 transition-opacity"></div>
-            <div className="w-72 h-72 rounded-full bg-gradient-to-br from-primary to-purple-500 flex items-center justify-center text-7xl font-bold text-white relative shadow-2xl group-hover:scale-105 transition-transform duration-500">
-              {personalInfo.name.charAt(0)}
+            {/* Glowing Background Effect */}
+            <div className="absolute inset-0 bg-primary blur-3xl opacity-20 rounded-full group-hover:opacity-40 transition-opacity duration-500"></div>
+            
+            {/* Image Container with Hover Effects */}
+            <div className="w-72 h-72 rounded-full overflow-hidden border-4 border-white shadow-2xl relative z-10 
+                            transform transition-all duration-500 ease-out 
+                            group-hover:scale-110 group-hover:-rotate-3 group-hover:shadow-primary/30">
+              <img 
+                src={abelPhoto} 
+                alt={personalInfo.name} 
+                className="w-full h-full object-cover object-center"
+              />
             </div>
           </div>
         </div>
